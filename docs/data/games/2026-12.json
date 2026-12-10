@@ -9052,5 +9052,328 @@
     "division": {
       "middle": 20
     }
+  },
+  {
+    "id": "VZefmTMH",
+    "rated": false,
+    "variant": "standard",
+    "speed": "blitz",
+    "perf": "blitz",
+    "createdAt": 1796850735963,
+    "lastMoveAt": 1796851158171,
+    "status": "resign",
+    "source": "friend",
+    "players": {
+      "white": {
+        "user": {
+          "name": "rushego",
+          "id": "rushego"
+        },
+        "rating": 1675
+      },
+      "black": {
+        "user": {
+          "name": "daoseeking",
+          "id": "daoseeking"
+        },
+        "rating": 1896
+      }
+    },
+    "fullId": "VZefmTMHM5ML",
+    "winner": "black",
+    "opening": {
+      "eco": "B10",
+      "name": "Caro-Kann Defense",
+      "ply": 2
+    },
+    "moves": "e4 c6 e5 d5 exd6 exd6 Nf3 Bg4 Be2 Nf6 h3 Bh5 b3 d5 Bb2 Be7 c4 O-O O-O Re8 Nc3 Nbd7 Re1 Qb6 Na4 Qb4 Bc3 Qa3 Bb2 Qd6 cxd5 Nxd5 Nc3 Bf6 Rb1 Re6 Nxd5 cxd5 Nd4 Bxe2 Rxe2 Rxe2 Qxe2 h6 Qg4 Re8 Nf5 Qe6 Nxh6+ Kh7 Nf5 g6 Nd4 Qd6 Nf3 Bxb2 Rxb2 Nf6 Ng5+ Kg7 Qd1 Qe5 Rc2 Qxg5 Qf3 Qe5 g3 Ne4 Rc7 Qxc7",
+    "clocks": [
+      30003,
+      30003,
+      29755,
+      30003,
+      29635,
+      29811,
+      29411,
+      29659,
+      29251,
+      29523,
+      29139,
+      29267,
+      28883,
+      29019,
+      28755,
+      28827,
+      28563,
+      28691,
+      27059,
+      28547,
+      25819,
+      28123,
+      24467,
+      27547,
+      24011,
+      26115,
+      23307,
+      25947,
+      22659,
+      25779,
+      21171,
+      25515,
+      19979,
+      25243,
+      18291,
+      24883,
+      17635,
+      24435,
+      16563,
+      23867,
+      16035,
+      23451,
+      15875,
+      22875,
+      15227,
+      22219,
+      15035,
+      20779,
+      14291,
+      20315,
+      13875,
+      18683,
+      13067,
+      16099,
+      11787,
+      15275,
+      11787,
+      15011,
+      11315,
+      14475,
+      9531,
+      14027,
+      7147,
+      13747,
+      6307,
+      13467,
+      5947,
+      13251,
+      5627,
+      12830,
+      5463
+    ],
+    "clock": {
+      "initial": 300,
+      "increment": 0,
+      "totalTime": 300
+    },
+    "division": {
+      "middle": 24,
+      "end": 57
+    }
+  },
+  {
+    "id": "9N9wYiLa",
+    "rated": false,
+    "variant": "standard",
+    "speed": "blitz",
+    "perf": "blitz",
+    "createdAt": 1796851161167,
+    "lastMoveAt": 1796851462418,
+    "status": "mate",
+    "source": "friend",
+    "players": {
+      "white": {
+        "user": {
+          "name": "daoseeking",
+          "id": "daoseeking"
+        },
+        "rating": 1896
+      },
+      "black": {
+        "user": {
+          "name": "rushego",
+          "id": "rushego"
+        },
+        "rating": 1675
+      }
+    },
+    "fullId": "9N9wYiLaJmf9",
+    "winner": "black",
+    "opening": {
+      "eco": "A41",
+      "name": "Modern Defense: Neo-Modern Defense",
+      "ply": 6
+    },
+    "moves": "e4 g6 d4 Bg7 c4 e5 d5 c6 f4 d6 Nc3 h5 Nf3 Bg4 fxe5 Bxe5 Be2 Bxc3+ bxc3 Qa5 Bb2 c5 O-O Nf6 Ng5 Ke7 h3 Bxe2 Qxe2 Nbd7 Qf3 h4 Rae1 Rh5 Qf4 Qxa2 e5 dxe5 Qxf6+ Nxf6 Rxe5+ Kf8 Bc1 Qxc4 Rxf6 Qxc3 Rxf7+ Kg8 Ree7 Qxc1+ Kh2 Qxg5 Rg7+ Kh8 d6 Qg3+ Kh1 Rf8 Rgf7 Rxf7 Rxf7 Qxd6 Rxb7 Rf5 Rb1 Qd3 Rb8+ Kh7 Rb7+ Kh6 Rxa7 Rf1+ Kh2 Qg3#",
+    "clocks": [
+      30003,
+      30003,
+      29715,
+      29923,
+      29611,
+      29803,
+      29331,
+      29611,
+      29227,
+      29123,
+      28915,
+      27963,
+      28851,
+      27779,
+      28411,
+      27411,
+      28323,
+      27123,
+      28099,
+      26739,
+      27459,
+      25875,
+      27091,
+      25587,
+      26939,
+      24667,
+      26515,
+      24283,
+      26371,
+      23923,
+      24579,
+      23131,
+      23771,
+      22419,
+      22947,
+      20827,
+      22683,
+      19067,
+      22491,
+      18915,
+      22363,
+      18307,
+      21915,
+      17459,
+      21691,
+      17051,
+      21299,
+      16891,
+      20195,
+      16147,
+      20147,
+      15763,
+      20011,
+      15667,
+      19715,
+      15163,
+      19635,
+      14427,
+      19427,
+      14291,
+      19355,
+      14171,
+      18771,
+      13971,
+      18379,
+      13667,
+      18075,
+      13539,
+      18011,
+      13467,
+      17323,
+      13363,
+      17256,
+      13367
+    ],
+    "clock": {
+      "initial": 300,
+      "increment": 0,
+      "totalTime": 300
+    },
+    "division": {
+      "middle": 19,
+      "end": 50
+    }
+  },
+  {
+    "id": "51NE2nj8",
+    "rated": false,
+    "variant": "standard",
+    "speed": "blitz",
+    "perf": "blitz",
+    "createdAt": 1796851464935,
+    "lastMoveAt": 1796851615481,
+    "status": "resign",
+    "source": "friend",
+    "players": {
+      "white": {
+        "user": {
+          "name": "rushego",
+          "id": "rushego"
+        },
+        "rating": 1675
+      },
+      "black": {
+        "user": {
+          "name": "daoseeking",
+          "id": "daoseeking"
+        },
+        "rating": 1896
+      }
+    },
+    "fullId": "51NE2nj89AjL",
+    "winner": "black",
+    "opening": {
+      "eco": "A00",
+      "name": "Hungarian Opening",
+      "ply": 1
+    },
+    "moves": "g3 e5 Bg2 d5 e3 e4 d3 Nc6 c3 Nf6 Ne2 Bf5 h3 exd3 Nf4 Bc5 Nxd3 Bb6 g4 Bg6 Nf4 O-O Bd2 Re8 Nxg6 fxg6 g5 Ne4 Bxe4 dxe4 h4 Rf8 Qa4 Ne5 Qxe4 Nd3+ Kd1 Nxf2+ Kc2 Nxe4",
+    "clocks": [
+      30003,
+      30003,
+      29955,
+      29939,
+      29579,
+      29827,
+      29435,
+      29627,
+      29243,
+      29059,
+      28715,
+      28843,
+      28347,
+      28747,
+      28091,
+      27907,
+      27883,
+      27483,
+      27427,
+      27363,
+      26659,
+      26779,
+      25467,
+      26531,
+      24419,
+      26427,
+      24163,
+      26283,
+      23979,
+      26283,
+      23603,
+      26155,
+      22563,
+      25867,
+      21643,
+      25387,
+      20875,
+      25259,
+      20611,
+      25058,
+      20419
+    ],
+    "clock": {
+      "initial": 300,
+      "increment": 0,
+      "totalTime": 300
+    },
+    "division": {
+      "middle": 30
+    }
   }
 ]
