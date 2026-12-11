@@ -17263,5 +17263,968 @@
       "middle": 19,
       "end": 77
     }
+  },
+  {
+    "id": "hdoSjRZY",
+    "rated": false,
+    "variant": "standard",
+    "speed": "blitz",
+    "perf": "blitz",
+    "createdAt": 1796998828769,
+    "lastMoveAt": 1796999080161,
+    "status": "resign",
+    "source": "friend",
+    "players": {
+      "white": {
+        "user": {
+          "name": "daoseeking",
+          "id": "daoseeking"
+        },
+        "rating": 1896
+      },
+      "black": {
+        "user": {
+          "name": "rushego",
+          "id": "rushego"
+        },
+        "rating": 1675
+      }
+    },
+    "fullId": "hdoSjRZYHmlm",
+    "winner": "white",
+    "opening": {
+      "eco": "B21",
+      "name": "Sicilian Defense: Smith-Morra Gambit",
+      "ply": 3
+    },
+    "moves": "e4 c5 d4 b6 c3 Bb7 Bd3 g6 Nf3 Bg7 O-O e6 Bg5 f6 Bh4 Ne7 Nbd2 Nbc6 Nc4 Nc8 e5 g5 exf6 Bxf6 Bg3 cxd4 cxd4 Nxd4 Nxd4 Bxd4 Bg6+ Ke7 Qxd4 Qf8 Be4 d5 Bxd5 Bxd5 Rad1 b5 Ne5 Nb6 Rfe1 h5 f3 Qf6 Nc6+ Kd7 Qxf6",
+    "clocks": [
+      30003,
+      30003,
+      29883,
+      29539,
+      29379,
+      29139,
+      28707,
+      28827,
+      28579,
+      28587,
+      28419,
+      28403,
+      28203,
+      28123,
+      28035,
+      27555,
+      27363,
+      26979,
+      27203,
+      25659,
+      26779,
+      25243,
+      26571,
+      24083,
+      26427,
+      23459,
+      26235,
+      23155,
+      25963,
+      23115,
+      25339,
+      22291,
+      25075,
+      19955,
+      24195,
+      19691,
+      23555,
+      19611,
+      22771,
+      19179,
+      22515,
+      17259,
+      22363,
+      16027,
+      21947,
+      14787,
+      21291,
+      14371,
+      21112,
+      14041
+    ],
+    "clock": {
+      "initial": 300,
+      "increment": 0,
+      "totalTime": 300
+    },
+    "division": {
+      "middle": 19
+    }
+  },
+  {
+    "id": "iEABsk3X",
+    "rated": false,
+    "variant": "standard",
+    "speed": "blitz",
+    "perf": "blitz",
+    "createdAt": 1796999085890,
+    "lastMoveAt": 1796999516707,
+    "status": "mate",
+    "source": "friend",
+    "players": {
+      "white": {
+        "user": {
+          "name": "rushego",
+          "id": "rushego"
+        },
+        "rating": 1675
+      },
+      "black": {
+        "user": {
+          "name": "daoseeking",
+          "id": "daoseeking"
+        },
+        "rating": 1896
+      }
+    },
+    "fullId": "iEABsk3X0YTQ",
+    "winner": "black",
+    "opening": {
+      "eco": "A04",
+      "name": "Zukertort Opening: Slav Invitation",
+      "ply": 2
+    },
+    "moves": "Nf3 c6 b4 d5 c4 dxc4 d3 Nf6 d4 Qb6 a3 e6 e3 Qa6 Be2 Bxb4+ Bd2 Bxd2+ Nbxd2 O-O Bxc4 Qa5 O-O Nbd7 h3 b5 Bd3 Ba6 Nb3 Qc7 a4 Rac8 axb5 Bxb5 Bxb5 cxb5 Rc1 Qb6 Ra1 Ne4 Qe2 Nc3 Qd3 Nf6 Nc5 Rfd8 Ra6 Qxc5 dxc5 Rxd3 Rxa7 h6 Ne5 Rd5 Nxf7 Rdxc5 f3 Nfd5 e4 Ne3 Rf2 Ncd1 Rd2 R5c7 Rxc7 Rxc7 Nd6 Rd7 e5 Kh7 f4 b4 g4 b3 g5 b2 gxh6 Kxh6 f5 b1=Q fxe6 Qg6+ Kh2 Qxe6 Nf7+ Qxf7 Rxd7 Qxd7 h4 Qd2+ Kg3 Qg2+ Kf4 Qh2+ Ke4 Qxh4+ Kd3 Qd8+ Ke2 g5 e6 Qe7 Ke1 Qxe6 Ke2 g4 Ke1 g3 Ke2 Qc4+ Ke1 Qc3+ Ke2 g2 Kf3 g1=Q Kf4 Nd5+ Ke4 Qcd4+ Kf5 N5e3+ Ke6 Qg6+ Ke7 Qdf6+ Kd7 Qgg7+ Kc8 Qff8#",
+    "clocks": [
+      30003,
+      30003,
+      29931,
+      30003,
+      29835,
+      29867,
+      29747,
+      29651,
+      29555,
+      29355,
+      29323,
+      28899,
+      29251,
+      28419,
+      28915,
+      28075,
+      28387,
+      27875,
+      28243,
+      27651,
+      28091,
+      27259,
+      27731,
+      26907,
+      27403,
+      26699,
+      27075,
+      26651,
+      26627,
+      26515,
+      26315,
+      25675,
+      26163,
+      25555,
+      25659,
+      25443,
+      25579,
+      25011,
+      25091,
+      24835,
+      24123,
+      24339,
+      23419,
+      23707,
+      22675,
+      22923,
+      22307,
+      22075,
+      21915,
+      21923,
+      21755,
+      21003,
+      21643,
+      19787,
+      20347,
+      18859,
+      19395,
+      18043,
+      19075,
+      17851,
+      18347,
+      17107,
+      17963,
+      15651,
+      16971,
+      15459,
+      16611,
+      14931,
+      16123,
+      14011,
+      15307,
+      13547,
+      13715,
+      13459,
+      13659,
+      13139,
+      13235,
+      13051,
+      13035,
+      12931,
+      12859,
+      12099,
+      12587,
+      11963,
+      12339,
+      11787,
+      12267,
+      11531,
+      12267,
+      11283,
+      12123,
+      11219,
+      12051,
+      10787,
+      12051,
+      10699,
+      11955,
+      10251,
+      11819,
+      9987,
+      11755,
+      9899,
+      11595,
+      9811,
+      11539,
+      9771,
+      11427,
+      9739,
+      11379,
+      9643,
+      11323,
+      9371,
+      11227,
+      8947,
+      11147,
+      8779,
+      11059,
+      8579,
+      10963,
+      8387,
+      10899,
+      8259,
+      10811,
+      8099,
+      10731,
+      8027,
+      10627,
+      7931,
+      10538,
+      7891
+    ],
+    "clock": {
+      "initial": 300,
+      "increment": 0,
+      "totalTime": 300
+    },
+    "division": {
+      "middle": 12,
+      "end": 65
+    }
+  },
+  {
+    "id": "RR0YuQeR",
+    "rated": false,
+    "variant": "standard",
+    "speed": "blitz",
+    "perf": "blitz",
+    "createdAt": 1796999517704,
+    "lastMoveAt": 1796999527230,
+    "status": "resign",
+    "source": "friend",
+    "players": {
+      "white": {
+        "user": {
+          "name": "daoseeking",
+          "id": "daoseeking"
+        },
+        "rating": 1896
+      },
+      "black": {
+        "user": {
+          "name": "rushego",
+          "id": "rushego"
+        },
+        "rating": 1675
+      }
+    },
+    "fullId": "RR0YuQeRk4es",
+    "winner": "white",
+    "opening": {
+      "eco": "B27",
+      "name": "Sicilian Defense",
+      "ply": 3
+    },
+    "moves": "e4 c5 Nf3 d5 exd5 Qxd5 Nc3 Qc6 Bb5",
+    "clocks": [
+      30003,
+      30003,
+      29891,
+      29947,
+      29771,
+      29939,
+      29699,
+      29803,
+      29579,
+      29585
+    ],
+    "clock": {
+      "initial": 300,
+      "increment": 0,
+      "totalTime": 300
+    },
+    "division": {}
+  },
+  {
+    "id": "3SBAaJlX",
+    "rated": false,
+    "variant": "standard",
+    "speed": "blitz",
+    "perf": "blitz",
+    "createdAt": 1796999532396,
+    "lastMoveAt": 1797000009643,
+    "status": "mate",
+    "source": "friend",
+    "players": {
+      "white": {
+        "user": {
+          "name": "rushego",
+          "id": "rushego"
+        },
+        "rating": 1675,
+        "analysis": {
+          "inaccuracy": 8,
+          "mistake": 1,
+          "blunder": 5,
+          "acpl": 64,
+          "accuracy": 83,
+          "phases": {
+            "opening": 79,
+            "middlegame": 80,
+            "endgame": 76
+          }
+        }
+      },
+      "black": {
+        "user": {
+          "name": "daoseeking",
+          "id": "daoseeking"
+        },
+        "rating": 1896,
+        "analysis": {
+          "inaccuracy": 8,
+          "mistake": 1,
+          "blunder": 6,
+          "acpl": 85,
+          "accuracy": 76,
+          "phases": {
+            "opening": 82,
+            "middlegame": 65,
+            "endgame": 69
+          }
+        }
+      }
+    },
+    "fullId": "3SBAaJlXXO7T",
+    "winner": "white",
+    "opening": {
+      "eco": "A00",
+      "name": "Grob Opening",
+      "ply": 1
+    },
+    "moves": "g4 d5 g5 b6 f4 Bb7 Bg2 Nd7 Nf3 g6 h4 Bg7 h5 h6 hxg6 fxg6 gxh6 Rxh6 d3 Ngf6 f5 Rxh1+ Bxh1 gxf5 Bg5 Nc5 Nc3 Qd6 Nb5 Qg3+ Kf1 O-O-O Nxa7+ Kb8 Nb5 Ng4 Bh4 Qf4 Qd2 Ne3+ Kf2 d4 Bg5 Qg4 Rg1 Qh5 Bxe3 dxe3+ Qxe3 Rg8 Qxe7 Na6 Rxg7 Rxg7 Qxg7 Qxh1 Qf8+ Bc8 Ke3 Qc1+ Nd2 Qxc2 Nc4 Qc1+ Kd4 Qf4+ Kc3 Qc1+ Kb3 Nc5+ Ka3 Qc2 b3 Qxe2 Nxb6 cxb6 Qd6+ Ka8 Qxb6 Qe7 Nc7+ Qxc7 Qxc7 Bb7 Qxc5 f4 Qf5 f3 d4 f2 Qxf2 Bd5 Kb2 Kb7 a4 Kb6 Qe2 Ka5 Qb5#",
+    "clocks": [
+      30003,
+      30003,
+      29947,
+      29731,
+      29883,
+      29635,
+      29787,
+      29427,
+      29707,
+      29027,
+      29531,
+      28947,
+      29411,
+      28739,
+      29315,
+      28531,
+      29219,
+      28251,
+      29155,
+      27523,
+      28931,
+      27371,
+      28835,
+      26891,
+      28211,
+      26627,
+      27875,
+      26403,
+      27667,
+      25963,
+      26643,
+      25499,
+      26155,
+      25347,
+      26003,
+      25123,
+      25179,
+      23611,
+      21235,
+      22139,
+      20499,
+      21395,
+      19883,
+      20283,
+      18867,
+      19355,
+      18435,
+      19107,
+      18435,
+      18747,
+      17131,
+      16395,
+      16491,
+      16291,
+      16371,
+      16171,
+      15723,
+      15899,
+      14371,
+      15419,
+      13555,
+      15275,
+      12051,
+      14995,
+      11531,
+      14539,
+      11259,
+      13995,
+      11011,
+      13723,
+      10451,
+      12163,
+      9115,
+      11219,
+      8219,
+      10523,
+      8059,
+      10307,
+      7555,
+      9491,
+      6899,
+      8635,
+      6899,
+      8075,
+      6779,
+      8019,
+      6595,
+      7955,
+      6531,
+      7699,
+      6363,
+      7659,
+      6235,
+      7659,
+      6139,
+      7659,
+      6003,
+      7567,
+      5905
+    ],
+    "analysis": [
+      {
+        "eval": -96,
+        "best": "e2e4",
+        "variation": "e4 e5 Nf3 Nc6 Bc4 Nf6 d3 Bc5 O-O d6",
+        "judgment": {
+          "name": "Mistake",
+          "comment": "Mistake. e4 was best."
+        }
+      },
+      {
+        "eval": -94
+      },
+      {
+        "eval": -96
+      },
+      {
+        "eval": -24,
+        "best": "h7h6",
+        "variation": "h6 d4 hxg5 Bxg5 f6 Bf4 c5 e3 Nc6 Bd3",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. h6 was best."
+        }
+      },
+      {
+        "eval": -88,
+        "best": "d2d4",
+        "variation": "d4 e6 Nf3 Nc6 Bf4 Bb4+ c3 Bd6 e3 h6",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. d4 was best."
+        }
+      },
+      {
+        "eval": -76
+      },
+      {
+        "eval": -99
+      },
+      {
+        "eval": -36,
+        "best": "b8c6",
+        "variation": "Nc6 d4 e6 Nf3 h6 Be3 Nge7 h4 hxg5 hxg5 Rxh1+ Bxh1",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Nc6 was best."
+        }
+      },
+      {
+        "eval": -56
+      },
+      {
+        "eval": -24
+      },
+      {
+        "eval": -78
+      },
+      {
+        "eval": -27
+      },
+      {
+        "eval": -23
+      },
+      {
+        "eval": 60,
+        "best": "g6h5",
+        "variation": "gxh5 d4 h6 Nc3 hxg5 fxg5 e5 Nh4 Ne7 e4 exd4 Nxd5",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. gxh5 was best."
+        }
+      },
+      {
+        "eval": 55
+      },
+      {
+        "eval": 55
+      },
+      {
+        "eval": -36,
+        "best": "d2d4",
+        "variation": "d4 e6 Qd3 Ne7 gxh6 Rxh6 Rxh6 Bxh6 Qe3 Nf8 Bd2 Nf5",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. d4 was best."
+        }
+      },
+      {
+        "eval": 15
+      },
+      {
+        "eval": -65,
+        "best": "d2d4",
+        "variation": "d4 Rxh1+ Bxh1 Nh6 Qd3 Nf5 Nc3 c5 Be3 Qc7 Ng5 Bxd4",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. d4 was best."
+        }
+      },
+      {
+        "eval": 26,
+        "best": "h6h1",
+        "variation": "Rxh1+ Bxh1 Nh6 Kd2 Nc5 Qg1 Qd6 Kd1 O-O-O Na3 Nf5 Nb5",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Rxh1+ was best."
+        }
+      },
+      {
+        "eval": -213,
+        "best": "h1h6",
+        "variation": "Rxh6 Bxh6 e3 e6 Qe2 Qe7 Bd2 O-O-O Nc3 e5 O-O-O Kb8",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Rxh6 was best."
+        }
+      },
+      {
+        "eval": -218
+      },
+      {
+        "eval": -202
+      },
+      {
+        "eval": -205
+      },
+      {
+        "eval": -242
+      },
+      {
+        "eval": -258
+      },
+      {
+        "eval": -268
+      },
+      {
+        "eval": -272
+      },
+      {
+        "eval": -324
+      },
+      {
+        "eval": -364
+      },
+      {
+        "eval": -362
+      },
+      {
+        "eval": -332
+      },
+      {
+        "eval": -364
+      },
+      {
+        "eval": -360
+      },
+      {
+        "eval": -356
+      },
+      {
+        "eval": -329
+      },
+      {
+        "mate": -1,
+        "best": "d1e1",
+        "variation": "Qe1 Nh2+ Nxh2 Qxg5 Nf3 Qg4 Qf2 Rh8 Bg2 Bxb2 Rb1 Bf6",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Checkmate is now unavoidable. Qe1 was best."
+        }
+      },
+      {
+        "eval": -371,
+        "best": "g4e3",
+        "variation": "Ne3#",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Lost forced checkmate sequence. Ne3# was best."
+        }
+      },
+      {
+        "eval": -476,
+        "best": "d1c1",
+        "variation": "Qc1 Qa4 Nxc7 Kxc7 b4 Bxa1 Bg5 Ne4 dxe4 dxe4 Qxa1",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Qc1 was best."
+        }
+      },
+      {
+        "eval": -469
+      },
+      {
+        "eval": -475
+      },
+      {
+        "eval": -411
+      },
+      {
+        "eval": -452
+      },
+      {
+        "eval": -205,
+        "best": "e3g4",
+        "variation": "Ng4+ Kf1 Qg3 Qe1 Nh2+ Nxh2 Qh3+ Kg1 Rh8 Bxb7 Qxh2+ Kf1",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Ng4+ was best."
+        }
+      },
+      {
+        "eval": -183
+      },
+      {
+        "eval": -141
+      },
+      {
+        "eval": -135
+      },
+      {
+        "eval": -138
+      },
+      {
+        "eval": -146
+      },
+      {
+        "eval": 389,
+        "best": "g7f6",
+        "variation": "Bf6 Qf4 Ne6 Qa4 Qh6 e3 f4 e4 Bxb2 Qa7+ Kc8 Qa4",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Bf6 was best."
+        }
+      },
+      {
+        "eval": 399
+      },
+      {
+        "eval": 394
+      },
+      {
+        "eval": 391
+      },
+      {
+        "eval": 393
+      },
+      {
+        "eval": 369
+      },
+      {
+        "eval": 371
+      },
+      {
+        "eval": 370
+      },
+      {
+        "eval": 350
+      },
+      {
+        "eval": 110,
+        "best": "b5d4",
+        "variation": "Nbd4 Kb7 Qf7 f4 Qxf4 Bh3 Qh2 Qf1+ Kg3 Bd7 Qh7 Nb8",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Nbd4 was best."
+        }
+      },
+      {
+        "eval": 101
+      },
+      {
+        "eval": 0,
+        "best": "e3f2",
+        "variation": "Kf2 Qxc2 Qf6 f4 Qc3 Qb1 a3 Bd7 Qe5 Qc1 Nbd4 Bh3",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Kf2 was best."
+        }
+      },
+      {
+        "eval": 0
+      },
+      {
+        "eval": 0
+      },
+      {
+        "eval": 0
+      },
+      {
+        "eval": -63,
+        "best": "e3f3",
+        "variation": "Kf3 Nc5 Qe7 Qf1+ Ke3 Qc1+",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Kf3 was best."
+        }
+      },
+      {
+        "eval": -4,
+        "best": "a6c5",
+        "variation": "Nc5 Nxc7 Qf4+ Kd5 Kxc7 Qe7+ Nd7 Qd6+ Qxd6+ Nxd6 Nf6+ Ke5",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Nc5 was best."
+        }
+      },
+      {
+        "eval": -39
+      },
+      {
+        "eval": -39
+      },
+      {
+        "eval": -39
+      },
+      {
+        "eval": 151,
+        "best": "c1d1",
+        "variation": "Qd1+ Ka3 Qxe2 Nc3 Qxd3 Ne5 Qd2 Nc6+ Kb7 Nd8+ Ka8 Nc6",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Qd1+ was best."
+        }
+      },
+      {
+        "eval": 153
+      },
+      {
+        "eval": 176
+      },
+      {
+        "eval": 0,
+        "best": "b5c3",
+        "variation": "Nc3 Na6 Qe8 Qc1 Qe5 Qh6 b4 Be6 Kb3 Kb7 d4 Bxc4+",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Nc3 was best."
+        }
+      },
+      {
+        "eval": 378,
+        "best": "c2c1",
+        "variation": "Qc1+ Nb2 Qe1 Nd4 Qc3 Nc6+ Kb7 Nd8+ Ka6 Nc6",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Qc1+ was best."
+        }
+      },
+      {
+        "eval": 10,
+        "best": "b5c7",
+        "variation": "Nxc7 Qf2 Nd5 Ne6 Qd6+ Kb7 Ncxb6 Qc5+ Qxc5 Nxc5 Nxc8 Kxc8",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Nxc7 was best."
+        }
+      },
+      {
+        "eval": 17
+      },
+      {
+        "eval": 25
+      },
+      {
+        "eval": 860,
+        "best": "b8b7",
+        "variation": "Kb7 Qd5+ Kb8 Qd8 Kb7 Nd6+ Kc6 Nxc8 Qe3 Qxb6+ Kd7 Na7",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Kb7 was best."
+        }
+      },
+      {
+        "eval": 826
+      },
+      {
+        "eval": 1026
+      },
+      {
+        "eval": 947
+      },
+      {
+        "eval": 923
+      },
+      {
+        "eval": 850
+      },
+      {
+        "eval": 1114
+      },
+      {
+        "eval": 1462
+      },
+      {
+        "mate": 7,
+        "best": "a8b8",
+        "variation": "Kb8 Qxf5 Kc7 Kb4 Kd6 Qf6+ Kd5 Qf3+ Kd4 Qxb7 Kxd3 Kc5",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Checkmate is now unavoidable. Kb8 was best."
+        }
+      },
+      {
+        "eval": 1794,
+        "best": "a3b4",
+        "variation": "Kb4 f3 Ka5 f2 Qxf2 Kb8 Qc5 Ka8 Kb6 Kb8 Qc7+ Ka8",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Lost forced checkmate sequence. Kb4 was best."
+        }
+      },
+      {
+        "mate": 11,
+        "best": "b7a6",
+        "variation": "Ba6 Qxf4 Kb7 Kb4 Kc6 Qf6+ Kd5 Qxa6 Kd4 Qd6+ Ke3 Kc5",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Checkmate is now unavoidable. Ba6 was best."
+        }
+      },
+      {
+        "mate": 12
+      },
+      {
+        "eval": 8115
+      },
+      {
+        "eval": 1606
+      },
+      {
+        "mate": 13,
+        "best": "b7a6",
+        "variation": "Ba6 Qf8+ Kb7 Kb4 Kc6 Qf3+ Kc7 Qf7+ Kc6 Qf6+ Kd5 a4",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Checkmate is now unavoidable. Ba6 was best."
+        }
+      },
+      {
+        "eval": 1177,
+        "best": "f2f8",
+        "variation": "Qf8+ Kb7 Qe7+ Kc8 Qc5+ Kd8 Qxd5+ Ke7 Qf3 Kd6 Qf6+ Kd5",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Lost forced checkmate sequence. Qf8+ was best."
+        }
+      },
+      {
+        "eval": 996
+      },
+      {
+        "eval": 915
+      },
+      {
+        "eval": 1026
+      },
+      {
+        "eval": 792
+      },
+      {
+        "mate": 1,
+        "best": "b6c6",
+        "variation": "Kc6 Qb5+ Kd6 Qxd5+ Kxd5 Kc3 Ke6 a5 Kf6 b4 Ke6 a6",
+        "judgment": {
+          "name": "Mistake",
+          "comment": "Checkmate is now unavoidable. Kc6 was best."
+        }
+      }
+    ],
+    "clock": {
+      "initial": 300,
+      "increment": 0,
+      "totalTime": 300
+    },
+    "division": {
+      "middle": 20,
+      "end": 56
+    }
   }
 ]
