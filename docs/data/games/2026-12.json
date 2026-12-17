@@ -36579,6 +36579,1091 @@
     },
     "division": {
       "middle": 20
+    },
+    "stockfishAnalysis": {
+      "engine": "stockfish",
+      "depth": 12,
+      "generatedAt": 1797525866270,
+      "positions": [
+        {
+          "cp": 33,
+          "mate": null
+        },
+        {
+          "cp": -41,
+          "mate": null
+        },
+        {
+          "cp": 72,
+          "mate": null
+        },
+        {
+          "cp": -69,
+          "mate": null
+        },
+        {
+          "cp": 75,
+          "mate": null
+        },
+        {
+          "cp": -80,
+          "mate": null
+        },
+        {
+          "cp": 85,
+          "mate": null
+        },
+        {
+          "cp": -22,
+          "mate": null
+        },
+        {
+          "cp": 58,
+          "mate": null
+        },
+        {
+          "cp": -53,
+          "mate": null
+        },
+        {
+          "cp": 50,
+          "mate": null
+        },
+        {
+          "cp": -34,
+          "mate": null
+        },
+        {
+          "cp": 36,
+          "mate": null
+        },
+        {
+          "cp": -51,
+          "mate": null
+        },
+        {
+          "cp": 42,
+          "mate": null
+        },
+        {
+          "cp": -16,
+          "mate": null
+        },
+        {
+          "cp": 98,
+          "mate": null
+        },
+        {
+          "cp": -10,
+          "mate": null
+        },
+        {
+          "cp": 26,
+          "mate": null
+        },
+        {
+          "cp": -21,
+          "mate": null
+        },
+        {
+          "cp": 21,
+          "mate": null
+        },
+        {
+          "cp": -18,
+          "mate": null
+        },
+        {
+          "cp": 21,
+          "mate": null
+        },
+        {
+          "cp": -19,
+          "mate": null
+        },
+        {
+          "cp": 103,
+          "mate": null
+        },
+        {
+          "cp": -14,
+          "mate": null
+        },
+        {
+          "cp": -4,
+          "mate": null
+        },
+        {
+          "cp": 90,
+          "mate": null
+        },
+        {
+          "cp": -86,
+          "mate": null
+        },
+        {
+          "cp": 72,
+          "mate": null
+        },
+        {
+          "cp": -77,
+          "mate": null
+        },
+        {
+          "cp": 65,
+          "mate": null
+        },
+        {
+          "cp": 147,
+          "mate": null
+        },
+        {
+          "cp": 86,
+          "mate": null
+        },
+        {
+          "cp": 43,
+          "mate": null
+        },
+        {
+          "cp": -38,
+          "mate": null
+        },
+        {
+          "cp": 98,
+          "mate": null
+        },
+        {
+          "cp": -21,
+          "mate": null
+        },
+        {
+          "cp": 68,
+          "mate": null
+        },
+        {
+          "cp": -69,
+          "mate": null
+        },
+        {
+          "cp": 282,
+          "mate": null
+        },
+        {
+          "cp": -161,
+          "mate": null
+        },
+        {
+          "cp": 191,
+          "mate": null
+        },
+        {
+          "cp": -201,
+          "mate": null
+        },
+        {
+          "cp": 194,
+          "mate": null
+        },
+        {
+          "cp": -89,
+          "mate": null
+        },
+        {
+          "cp": 145,
+          "mate": null
+        },
+        {
+          "cp": -162,
+          "mate": null
+        },
+        {
+          "cp": 158,
+          "mate": null
+        },
+        {
+          "cp": -108,
+          "mate": null
+        },
+        {
+          "cp": 164,
+          "mate": null
+        },
+        {
+          "cp": -145,
+          "mate": null
+        },
+        {
+          "cp": 158,
+          "mate": null
+        },
+        {
+          "cp": -144,
+          "mate": null
+        },
+        {
+          "cp": 204,
+          "mate": null
+        },
+        {
+          "cp": -225,
+          "mate": null
+        },
+        {
+          "cp": 280,
+          "mate": null
+        },
+        {
+          "cp": -279,
+          "mate": null
+        },
+        {
+          "cp": 291,
+          "mate": null
+        },
+        {
+          "cp": -289,
+          "mate": null
+        },
+        {
+          "cp": 351,
+          "mate": null
+        },
+        {
+          "cp": -303,
+          "mate": null
+        },
+        {
+          "cp": 352,
+          "mate": null
+        },
+        {
+          "cp": -238,
+          "mate": null
+        },
+        {
+          "cp": 311,
+          "mate": null
+        },
+        {
+          "cp": -231,
+          "mate": null
+        },
+        {
+          "cp": 286,
+          "mate": null
+        },
+        {
+          "cp": -297,
+          "mate": null
+        },
+        {
+          "cp": 510,
+          "mate": null
+        },
+        {
+          "cp": -325,
+          "mate": null
+        },
+        {
+          "cp": 315,
+          "mate": null
+        },
+        {
+          "cp": -296,
+          "mate": null
+        },
+        {
+          "cp": 330,
+          "mate": null
+        },
+        {
+          "cp": -208,
+          "mate": null
+        },
+        {
+          "cp": 199,
+          "mate": null
+        },
+        {
+          "cp": -225,
+          "mate": null
+        },
+        {
+          "cp": 217,
+          "mate": null
+        },
+        {
+          "cp": -162,
+          "mate": null
+        },
+        {
+          "cp": 137,
+          "mate": null
+        },
+        {
+          "cp": -126,
+          "mate": null
+        },
+        {
+          "cp": 186,
+          "mate": null
+        },
+        {
+          "cp": -99,
+          "mate": null
+        },
+        {
+          "cp": 401,
+          "mate": null
+        },
+        {
+          "cp": -120,
+          "mate": null
+        },
+        {
+          "cp": 173,
+          "mate": null
+        },
+        {
+          "cp": 332,
+          "mate": null
+        },
+        {
+          "cp": -342,
+          "mate": null
+        },
+        {
+          "cp": null,
+          "mate": 1
+        },
+        {
+          "cp": null,
+          "mate": 0
+        }
+      ],
+      "moves": [
+        {
+          "ply": 1,
+          "san": "e4",
+          "mover": "w",
+          "best": "e2e4",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 2,
+          "san": "d5",
+          "mover": "b",
+          "best": "c7c5",
+          "cpLoss": 31,
+          "judgment": null
+        },
+        {
+          "ply": 3,
+          "san": "exd5",
+          "mover": "w",
+          "best": "e4d5",
+          "cpLoss": 3,
+          "judgment": null
+        },
+        {
+          "ply": 4,
+          "san": "Qxd5",
+          "mover": "b",
+          "best": "c7c6",
+          "cpLoss": 6,
+          "judgment": null
+        },
+        {
+          "ply": 5,
+          "san": "Nc3",
+          "mover": "w",
+          "best": "b1c3",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 6,
+          "san": "Qa5",
+          "mover": "b",
+          "best": "d5d8",
+          "cpLoss": 5,
+          "judgment": null
+        },
+        {
+          "ply": 7,
+          "san": "g3",
+          "mover": "w",
+          "best": "g1f3",
+          "cpLoss": 63,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 8,
+          "san": "Bf5",
+          "mover": "b",
+          "best": "e7e5",
+          "cpLoss": 36,
+          "judgment": null
+        },
+        {
+          "ply": 9,
+          "san": "Bg2",
+          "mover": "w",
+          "best": "b2b4",
+          "cpLoss": 5,
+          "judgment": null
+        },
+        {
+          "ply": 10,
+          "san": "c6",
+          "mover": "b",
+          "best": "c7c6",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 11,
+          "san": "Nge2",
+          "mover": "w",
+          "best": "g1f3",
+          "cpLoss": 16,
+          "judgment": null
+        },
+        {
+          "ply": 12,
+          "san": "Qc7",
+          "mover": "b",
+          "best": "g8f6",
+          "cpLoss": 2,
+          "judgment": null
+        },
+        {
+          "ply": 13,
+          "san": "d4",
+          "mover": "w",
+          "best": "d2d3",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 14,
+          "san": "e6",
+          "mover": "b",
+          "best": "e7e6",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 15,
+          "san": "Bf4",
+          "mover": "w",
+          "best": "c3e4",
+          "cpLoss": 26,
+          "judgment": null
+        },
+        {
+          "ply": 16,
+          "san": "Bd6",
+          "mover": "b",
+          "best": "f8d6",
+          "cpLoss": 82,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 17,
+          "san": "O-O",
+          "mover": "w",
+          "best": "c3b5",
+          "cpLoss": 88,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 18,
+          "san": "Nd7",
+          "mover": "b",
+          "best": "d6f4",
+          "cpLoss": 16,
+          "judgment": null
+        },
+        {
+          "ply": 19,
+          "san": "Re1",
+          "mover": "w",
+          "best": "f1e1",
+          "cpLoss": 5,
+          "judgment": null
+        },
+        {
+          "ply": 20,
+          "san": "Ne7",
+          "mover": "b",
+          "best": "g8e7",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 21,
+          "san": "Bxd6",
+          "mover": "w",
+          "best": "f4d2",
+          "cpLoss": 3,
+          "judgment": null
+        },
+        {
+          "ply": 22,
+          "san": "Qxd6",
+          "mover": "b",
+          "best": "c7d6",
+          "cpLoss": 3,
+          "judgment": null
+        },
+        {
+          "ply": 23,
+          "san": "Nf4",
+          "mover": "w",
+          "best": "c3e4",
+          "cpLoss": 2,
+          "judgment": null
+        },
+        {
+          "ply": 24,
+          "san": "g5",
+          "mover": "b",
+          "best": "e8g8",
+          "cpLoss": 84,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 25,
+          "san": "Nh3",
+          "mover": "w",
+          "best": "f4h5",
+          "cpLoss": 89,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 26,
+          "san": "h6",
+          "mover": "b",
+          "best": "h7h6",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 27,
+          "san": "Ne2",
+          "mover": "w",
+          "best": "f2f4",
+          "cpLoss": 86,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 28,
+          "san": "O-O-O",
+          "mover": "b",
+          "best": "e8c8",
+          "cpLoss": 4,
+          "judgment": null
+        },
+        {
+          "ply": 29,
+          "san": "c3",
+          "mover": "w",
+          "best": "c2c3",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 30,
+          "san": "Nb6",
+          "mover": "b",
+          "best": "c8b8",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 31,
+          "san": "Qb3",
+          "mover": "w",
+          "best": "d1b3",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 32,
+          "san": "Ned5",
+          "mover": "b",
+          "best": "c8b8",
+          "cpLoss": 212,
+          "judgment": "mistake"
+        },
+        {
+          "ply": 33,
+          "san": "a4",
+          "mover": "w",
+          "best": "c3c4",
+          "cpLoss": 233,
+          "judgment": "blunder"
+        },
+        {
+          "ply": 34,
+          "san": "Bg6",
+          "mover": "b",
+          "best": "a7a5",
+          "cpLoss": 129,
+          "judgment": "mistake"
+        },
+        {
+          "ply": 35,
+          "san": "a5",
+          "mover": "w",
+          "best": "a4a5",
+          "cpLoss": 5,
+          "judgment": null
+        },
+        {
+          "ply": 36,
+          "san": "Na8",
+          "mover": "b",
+          "best": "b6d7",
+          "cpLoss": 60,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 37,
+          "san": "a6",
+          "mover": "w",
+          "best": "a1a4",
+          "cpLoss": 77,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 38,
+          "san": "b6",
+          "mover": "b",
+          "best": "b7b5",
+          "cpLoss": 47,
+          "judgment": null
+        },
+        {
+          "ply": 39,
+          "san": "c4",
+          "mover": "w",
+          "best": "c3c4",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 40,
+          "san": "Ndc7",
+          "mover": "b",
+          "best": "d6b4",
+          "cpLoss": 213,
+          "judgment": "mistake"
+        },
+        {
+          "ply": 41,
+          "san": "c5",
+          "mover": "w",
+          "best": "f2f4",
+          "cpLoss": 121,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 42,
+          "san": "Qd7",
+          "mover": "b",
+          "best": "d6d7",
+          "cpLoss": 30,
+          "judgment": null
+        },
+        {
+          "ply": 43,
+          "san": "cxb6",
+          "mover": "w",
+          "best": "f2f4",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 44,
+          "san": "Nxb6",
+          "mover": "b",
+          "best": "a8b6",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 45,
+          "san": "Red1",
+          "mover": "w",
+          "best": "a1c1",
+          "cpLoss": 105,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 46,
+          "san": "f6",
+          "mover": "b",
+          "best": "g6h5",
+          "cpLoss": 56,
+          "judgment": null
+        },
+        {
+          "ply": 47,
+          "san": "Rac1",
+          "mover": "w",
+          "best": "a1c1",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 48,
+          "san": "Ncd5",
+          "mover": "b",
+          "best": "c7d5",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 49,
+          "san": "Rc5",
+          "mover": "w",
+          "best": "e2c3",
+          "cpLoss": 50,
+          "judgment": null
+        },
+        {
+          "ply": 50,
+          "san": "Be8",
+          "mover": "b",
+          "best": "c8b8",
+          "cpLoss": 56,
+          "judgment": null
+        },
+        {
+          "ply": 51,
+          "san": "Rdc1",
+          "mover": "w",
+          "best": "d1c1",
+          "cpLoss": 19,
+          "judgment": null
+        },
+        {
+          "ply": 52,
+          "san": "Qd6",
+          "mover": "b",
+          "best": "d7d6",
+          "cpLoss": 13,
+          "judgment": null
+        },
+        {
+          "ply": 53,
+          "san": "f4",
+          "mover": "w",
+          "best": "g1f1",
+          "cpLoss": 14,
+          "judgment": null
+        },
+        {
+          "ply": 54,
+          "san": "g4",
+          "mover": "b",
+          "best": "c8b8",
+          "cpLoss": 60,
+          "judgment": null
+        },
+        {
+          "ply": 55,
+          "san": "Nf2",
+          "mover": "w",
+          "best": "h3f2",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 56,
+          "san": "f5",
+          "mover": "b",
+          "best": "h6h5",
+          "cpLoss": 55,
+          "judgment": null
+        },
+        {
+          "ply": 57,
+          "san": "Nd3",
+          "mover": "w",
+          "best": "f2d3",
+          "cpLoss": 1,
+          "judgment": null
+        },
+        {
+          "ply": 58,
+          "san": "Kc7",
+          "mover": "b",
+          "best": "c8b8",
+          "cpLoss": 12,
+          "judgment": null
+        },
+        {
+          "ply": 59,
+          "san": "Ne5",
+          "mover": "w",
+          "best": "d3e5",
+          "cpLoss": 2,
+          "judgment": null
+        },
+        {
+          "ply": 60,
+          "san": "Rb8",
+          "mover": "b",
+          "best": "c7b8",
+          "cpLoss": 62,
+          "judgment": null
+        },
+        {
+          "ply": 61,
+          "san": "Qc2",
+          "mover": "w",
+          "best": "b3c2",
+          "cpLoss": 48,
+          "judgment": null
+        },
+        {
+          "ply": 62,
+          "san": "Nb4",
+          "mover": "b",
+          "best": "d5b4",
+          "cpLoss": 49,
+          "judgment": null
+        },
+        {
+          "ply": 63,
+          "san": "Qc3",
+          "mover": "w",
+          "best": "c2d2",
+          "cpLoss": 114,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 64,
+          "san": "N6d5",
+          "mover": "b",
+          "best": "b6a4",
+          "cpLoss": 73,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 65,
+          "san": "Qc4",
+          "mover": "w",
+          "best": "c3a3",
+          "cpLoss": 80,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 66,
+          "san": "Rb6",
+          "mover": "b",
+          "best": "h8h7",
+          "cpLoss": 55,
+          "judgment": null
+        },
+        {
+          "ply": 67,
+          "san": "Nc3",
+          "mover": "w",
+          "best": "e2c3",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 68,
+          "san": "Nxa6",
+          "mover": "b",
+          "best": "c7b8",
+          "cpLoss": 213,
+          "judgment": "mistake"
+        },
+        {
+          "ply": 69,
+          "san": "Nxd5+",
+          "mover": "w",
+          "best": "c4a6",
+          "cpLoss": 185,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 70,
+          "san": "exd5",
+          "mover": "b",
+          "best": "e6d5",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 71,
+          "san": "Rxd5",
+          "mover": "w",
+          "best": "c5d5",
+          "cpLoss": 19,
+          "judgment": null
+        },
+        {
+          "ply": 72,
+          "san": "Qb4",
+          "mover": "b",
+          "best": "d6b4",
+          "cpLoss": 34,
+          "judgment": null
+        },
+        {
+          "ply": 73,
+          "san": "Qxb4",
+          "mover": "w",
+          "best": "c4e2",
+          "cpLoss": 122,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 74,
+          "san": "Nxb4",
+          "mover": "b",
+          "best": "a6b4",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 75,
+          "san": "Rdc5",
+          "mover": "w",
+          "best": "d5c5",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 76,
+          "san": "h5",
+          "mover": "b",
+          "best": "h8f8",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 77,
+          "san": "R1c4",
+          "mover": "w",
+          "best": "d4d5",
+          "cpLoss": 55,
+          "judgment": null
+        },
+        {
+          "ply": 78,
+          "san": "h4",
+          "mover": "b",
+          "best": "h5h4",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 79,
+          "san": "d5",
+          "mover": "w",
+          "best": "d4d5",
+          "cpLoss": 11,
+          "judgment": null
+        },
+        {
+          "ply": 80,
+          "san": "Rh6",
+          "mover": "b",
+          "best": "h4h3",
+          "cpLoss": 60,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 81,
+          "san": "dxc6",
+          "mover": "w",
+          "best": "g3h4",
+          "cpLoss": 87,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 82,
+          "san": "Bxc6",
+          "mover": "b",
+          "best": "h4h3",
+          "cpLoss": 302,
+          "judgment": "blunder"
+        },
+        {
+          "ply": 83,
+          "san": "Nf7",
+          "mover": "w",
+          "best": "g3h4",
+          "cpLoss": 281,
+          "judgment": "blunder"
+        },
+        {
+          "ply": 84,
+          "san": "Re6",
+          "mover": "b",
+          "best": "h6f6",
+          "cpLoss": 53,
+          "judgment": null
+        },
+        {
+          "ply": 85,
+          "san": "Ng5",
+          "mover": "w",
+          "best": "f7e5",
+          "cpLoss": 505,
+          "judgment": "blunder"
+        },
+        {
+          "ply": 86,
+          "san": "Re1+",
+          "mover": "b",
+          "best": "e6e1",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 87,
+          "san": "Kf2",
+          "mover": "w",
+          "best": "g2f1",
+          "cpLoss": 658,
+          "judgment": "blunder"
+        },
+        {
+          "ply": 88,
+          "san": "Nd3#",
+          "mover": "b",
+          "best": "b4d3",
+          "cpLoss": 0,
+          "judgment": null
+        }
+      ],
+      "summary": {
+        "w": {
+          "inaccuracy": 12,
+          "mistake": 0,
+          "blunder": 4,
+          "acpl": 72,
+          "accuracy": 83.4
+        },
+        "b": {
+          "inaccuracy": 5,
+          "mistake": 4,
+          "blunder": 1,
+          "acpl": 48,
+          "accuracy": 86.1
+        }
+      }
     }
   },
   {
@@ -36692,6 +37777,827 @@
     "division": {
       "middle": 15,
       "end": 50
+    },
+    "stockfishAnalysis": {
+      "engine": "stockfish",
+      "depth": 12,
+      "generatedAt": 1797525861595,
+      "positions": [
+        {
+          "cp": 33,
+          "mate": null
+        },
+        {
+          "cp": -41,
+          "mate": null
+        },
+        {
+          "cp": 77,
+          "mate": null
+        },
+        {
+          "cp": -57,
+          "mate": null
+        },
+        {
+          "cp": 58,
+          "mate": null
+        },
+        {
+          "cp": -22,
+          "mate": null
+        },
+        {
+          "cp": 26,
+          "mate": null
+        },
+        {
+          "cp": -29,
+          "mate": null
+        },
+        {
+          "cp": 34,
+          "mate": null
+        },
+        {
+          "cp": -28,
+          "mate": null
+        },
+        {
+          "cp": 46,
+          "mate": null
+        },
+        {
+          "cp": 19,
+          "mate": null
+        },
+        {
+          "cp": -22,
+          "mate": null
+        },
+        {
+          "cp": 27,
+          "mate": null
+        },
+        {
+          "cp": -21,
+          "mate": null
+        },
+        {
+          "cp": 22,
+          "mate": null
+        },
+        {
+          "cp": -16,
+          "mate": null
+        },
+        {
+          "cp": 20,
+          "mate": null
+        },
+        {
+          "cp": -17,
+          "mate": null
+        },
+        {
+          "cp": 20,
+          "mate": null
+        },
+        {
+          "cp": 4,
+          "mate": null
+        },
+        {
+          "cp": 10,
+          "mate": null
+        },
+        {
+          "cp": -17,
+          "mate": null
+        },
+        {
+          "cp": 17,
+          "mate": null
+        },
+        {
+          "cp": -18,
+          "mate": null
+        },
+        {
+          "cp": 8,
+          "mate": null
+        },
+        {
+          "cp": 21,
+          "mate": null
+        },
+        {
+          "cp": -15,
+          "mate": null
+        },
+        {
+          "cp": 8,
+          "mate": null
+        },
+        {
+          "cp": -2,
+          "mate": null
+        },
+        {
+          "cp": 10,
+          "mate": null
+        },
+        {
+          "cp": -11,
+          "mate": null
+        },
+        {
+          "cp": 51,
+          "mate": null
+        },
+        {
+          "cp": -54,
+          "mate": null
+        },
+        {
+          "cp": 44,
+          "mate": null
+        },
+        {
+          "cp": -6,
+          "mate": null
+        },
+        {
+          "cp": 11,
+          "mate": null
+        },
+        {
+          "cp": -10,
+          "mate": null
+        },
+        {
+          "cp": 11,
+          "mate": null
+        },
+        {
+          "cp": 40,
+          "mate": null
+        },
+        {
+          "cp": 0,
+          "mate": null
+        },
+        {
+          "cp": 0,
+          "mate": null
+        },
+        {
+          "cp": -15,
+          "mate": null
+        },
+        {
+          "cp": 12,
+          "mate": null
+        },
+        {
+          "cp": -8,
+          "mate": null
+        },
+        {
+          "cp": 28,
+          "mate": null
+        },
+        {
+          "cp": -29,
+          "mate": null
+        },
+        {
+          "cp": 407,
+          "mate": null
+        },
+        {
+          "cp": -43,
+          "mate": null
+        },
+        {
+          "cp": 446,
+          "mate": null
+        },
+        {
+          "cp": -406,
+          "mate": null
+        },
+        {
+          "cp": 411,
+          "mate": null
+        },
+        {
+          "cp": -509,
+          "mate": null
+        },
+        {
+          "cp": 499,
+          "mate": null
+        },
+        {
+          "cp": -528,
+          "mate": null
+        },
+        {
+          "cp": 555,
+          "mate": null
+        },
+        {
+          "cp": -547,
+          "mate": null
+        },
+        {
+          "cp": 568,
+          "mate": null
+        },
+        {
+          "cp": -482,
+          "mate": null
+        },
+        {
+          "cp": 477,
+          "mate": null
+        },
+        {
+          "cp": -472,
+          "mate": null
+        },
+        {
+          "cp": 482,
+          "mate": null
+        },
+        {
+          "cp": -492,
+          "mate": null
+        },
+        {
+          "cp": 521,
+          "mate": null
+        },
+        {
+          "cp": -583,
+          "mate": null
+        },
+        {
+          "cp": 656,
+          "mate": null
+        },
+        {
+          "cp": -664,
+          "mate": null
+        }
+      ],
+      "moves": [
+        {
+          "ply": 1,
+          "san": "e4",
+          "mover": "w",
+          "best": "e2e4",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 2,
+          "san": "c6",
+          "mover": "b",
+          "best": "c7c5",
+          "cpLoss": 36,
+          "judgment": null
+        },
+        {
+          "ply": 3,
+          "san": "d4",
+          "mover": "w",
+          "best": "d2d4",
+          "cpLoss": 20,
+          "judgment": null
+        },
+        {
+          "ply": 4,
+          "san": "d5",
+          "mover": "b",
+          "best": "d7d5",
+          "cpLoss": 1,
+          "judgment": null
+        },
+        {
+          "ply": 5,
+          "san": "exd5",
+          "mover": "w",
+          "best": "e4e5",
+          "cpLoss": 36,
+          "judgment": null
+        },
+        {
+          "ply": 6,
+          "san": "cxd5",
+          "mover": "b",
+          "best": "c6d5",
+          "cpLoss": 4,
+          "judgment": null
+        },
+        {
+          "ply": 7,
+          "san": "Nf3",
+          "mover": "w",
+          "best": "g1f3",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 8,
+          "san": "Nc6",
+          "mover": "b",
+          "best": "g8f6",
+          "cpLoss": 5,
+          "judgment": null
+        },
+        {
+          "ply": 9,
+          "san": "Bb5",
+          "mover": "w",
+          "best": "f1b5",
+          "cpLoss": 6,
+          "judgment": null
+        },
+        {
+          "ply": 10,
+          "san": "Bg4",
+          "mover": "b",
+          "best": "e7e6",
+          "cpLoss": 18,
+          "judgment": null
+        },
+        {
+          "ply": 11,
+          "san": "Bxc6+",
+          "mover": "w",
+          "best": "c2c4",
+          "cpLoss": 65,
+          "judgment": "inaccuracy"
+        },
+        {
+          "ply": 12,
+          "san": "bxc6",
+          "mover": "b",
+          "best": "b7c6",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 13,
+          "san": "c3",
+          "mover": "w",
+          "best": "c2c4",
+          "cpLoss": 5,
+          "judgment": null
+        },
+        {
+          "ply": 14,
+          "san": "Bxf3",
+          "mover": "b",
+          "best": "g4f3",
+          "cpLoss": 6,
+          "judgment": null
+        },
+        {
+          "ply": 15,
+          "san": "Qxf3",
+          "mover": "w",
+          "best": "d1f3",
+          "cpLoss": 1,
+          "judgment": null
+        },
+        {
+          "ply": 16,
+          "san": "e6",
+          "mover": "b",
+          "best": "e7e6",
+          "cpLoss": 6,
+          "judgment": null
+        },
+        {
+          "ply": 17,
+          "san": "Bf4",
+          "mover": "w",
+          "best": "e1g1",
+          "cpLoss": 4,
+          "judgment": null
+        },
+        {
+          "ply": 18,
+          "san": "Nf6",
+          "mover": "b",
+          "best": "g8e7",
+          "cpLoss": 3,
+          "judgment": null
+        },
+        {
+          "ply": 19,
+          "san": "Nd2",
+          "mover": "w",
+          "best": "e1g1",
+          "cpLoss": 3,
+          "judgment": null
+        },
+        {
+          "ply": 20,
+          "san": "Qb6",
+          "mover": "b",
+          "best": "c6c5",
+          "cpLoss": 24,
+          "judgment": null
+        },
+        {
+          "ply": 21,
+          "san": "b3",
+          "mover": "w",
+          "best": "e1g1",
+          "cpLoss": 14,
+          "judgment": null
+        },
+        {
+          "ply": 22,
+          "san": "c5",
+          "mover": "b",
+          "best": "c6c5",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 23,
+          "san": "Be5",
+          "mover": "w",
+          "best": "d4c5",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 24,
+          "san": "Be7",
+          "mover": "b",
+          "best": "f6d7",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 25,
+          "san": "O-O",
+          "mover": "w",
+          "best": "d4c5",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 26,
+          "san": "cxd4",
+          "mover": "b",
+          "best": "e8g8",
+          "cpLoss": 29,
+          "judgment": null
+        },
+        {
+          "ply": 27,
+          "san": "Bxd4",
+          "mover": "w",
+          "best": "e5d4",
+          "cpLoss": 6,
+          "judgment": null
+        },
+        {
+          "ply": 28,
+          "san": "Qc6",
+          "mover": "b",
+          "best": "b6c7",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 29,
+          "san": "Rac1",
+          "mover": "w",
+          "best": "c3c4",
+          "cpLoss": 6,
+          "judgment": null
+        },
+        {
+          "ply": 30,
+          "san": "Rc8",
+          "mover": "b",
+          "best": "e8g8",
+          "cpLoss": 8,
+          "judgment": null
+        },
+        {
+          "ply": 31,
+          "san": "Bxa7",
+          "mover": "w",
+          "best": "d4a7",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 32,
+          "san": "Qa6",
+          "mover": "b",
+          "best": "c8a8",
+          "cpLoss": 40,
+          "judgment": null
+        },
+        {
+          "ply": 33,
+          "san": "Bd4",
+          "mover": "w",
+          "best": "a7d4",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 34,
+          "san": "Qxa2",
+          "mover": "b",
+          "best": "a6a2",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 35,
+          "san": "Rfd1",
+          "mover": "w",
+          "best": "f3d3",
+          "cpLoss": 38,
+          "judgment": null
+        },
+        {
+          "ply": 36,
+          "san": "O-O",
+          "mover": "b",
+          "best": "e8g8",
+          "cpLoss": 5,
+          "judgment": null
+        },
+        {
+          "ply": 37,
+          "san": "h3",
+          "mover": "w",
+          "best": "h2h3",
+          "cpLoss": 1,
+          "judgment": null
+        },
+        {
+          "ply": 38,
+          "san": "Rfd8",
+          "mover": "b",
+          "best": "a2a8",
+          "cpLoss": 1,
+          "judgment": null
+        },
+        {
+          "ply": 39,
+          "san": "g4",
+          "mover": "w",
+          "best": "d4b6",
+          "cpLoss": 51,
+          "judgment": null
+        },
+        {
+          "ply": 40,
+          "san": "Ne4",
+          "mover": "b",
+          "best": "h7h6",
+          "cpLoss": 40,
+          "judgment": null
+        },
+        {
+          "ply": 41,
+          "san": "Nxe4",
+          "mover": "w",
+          "best": "d2e4",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 42,
+          "san": "dxe4",
+          "mover": "b",
+          "best": "d5e4",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 43,
+          "san": "Qxe4",
+          "mover": "w",
+          "best": "f3e4",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 44,
+          "san": "Qxb3",
+          "mover": "b",
+          "best": "a2b3",
+          "cpLoss": 4,
+          "judgment": null
+        },
+        {
+          "ply": 45,
+          "san": "Qe5",
+          "mover": "w",
+          "best": "c1a1",
+          "cpLoss": 20,
+          "judgment": null
+        },
+        {
+          "ply": 46,
+          "san": "Bf6",
+          "mover": "b",
+          "best": "e7f6",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 47,
+          "san": "Qf4",
+          "mover": "w",
+          "best": "e5e1",
+          "cpLoss": 378,
+          "judgment": "blunder"
+        },
+        {
+          "ply": 48,
+          "san": "Rxc3",
+          "mover": "b",
+          "best": "e6e5",
+          "cpLoss": 364,
+          "judgment": "blunder"
+        },
+        {
+          "ply": 49,
+          "san": "Bxf6",
+          "mover": "w",
+          "best": "d4c3",
+          "cpLoss": 403,
+          "judgment": "blunder"
+        },
+        {
+          "ply": 50,
+          "san": "Rxd1+",
+          "mover": "b",
+          "best": "d8d1",
+          "cpLoss": 40,
+          "judgment": null
+        },
+        {
+          "ply": 51,
+          "san": "Rxd1",
+          "mover": "w",
+          "best": "c1d1",
+          "cpLoss": 5,
+          "judgment": null
+        },
+        {
+          "ply": 52,
+          "san": "Qxd1+",
+          "mover": "b",
+          "best": "b3d1",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 53,
+          "san": "Kg2",
+          "mover": "w",
+          "best": "g1h2",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 54,
+          "san": "gxf6",
+          "mover": "b",
+          "best": "d1d5",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 55,
+          "san": "Qxf6",
+          "mover": "w",
+          "best": "f4f6",
+          "cpLoss": 27,
+          "judgment": null
+        },
+        {
+          "ply": 56,
+          "san": "Qd5+",
+          "mover": "b",
+          "best": "d1d5",
+          "cpLoss": 8,
+          "judgment": null
+        },
+        {
+          "ply": 57,
+          "san": "Kh2",
+          "mover": "w",
+          "best": "g2h2",
+          "cpLoss": 21,
+          "judgment": null
+        },
+        {
+          "ply": 58,
+          "san": "Qd3",
+          "mover": "b",
+          "best": "c3c1",
+          "cpLoss": 86,
+          "judgment": null
+        },
+        {
+          "ply": 59,
+          "san": "Qg5+",
+          "mover": "w",
+          "best": "f6h6",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 60,
+          "san": "Qg6",
+          "mover": "b",
+          "best": "g8f8",
+          "cpLoss": 5,
+          "judgment": null
+        },
+        {
+          "ply": 61,
+          "san": "Qd8+",
+          "mover": "w",
+          "best": "g5d8",
+          "cpLoss": 10,
+          "judgment": null
+        },
+        {
+          "ply": 62,
+          "san": "Kg7",
+          "mover": "b",
+          "best": "g8g7",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 63,
+          "san": "Qd4+",
+          "mover": "w",
+          "best": "d8a5",
+          "cpLoss": 29,
+          "judgment": null
+        },
+        {
+          "ply": 64,
+          "san": "Qf6",
+          "mover": "b",
+          "best": "g6f6",
+          "cpLoss": 0,
+          "judgment": null
+        },
+        {
+          "ply": 65,
+          "san": "Qxf6+",
+          "mover": "w",
+          "best": "d4d2",
+          "cpLoss": 73,
+          "judgment": null
+        },
+        {
+          "ply": 66,
+          "san": "Kxf6",
+          "mover": "b",
+          "best": "g7f6",
+          "cpLoss": 0,
+          "judgment": null
+        }
+      ],
+      "summary": {
+        "w": {
+          "inaccuracy": 1,
+          "mistake": 0,
+          "blunder": 2,
+          "acpl": 37,
+          "accuracy": 91.5
+        },
+        "b": {
+          "inaccuracy": 0,
+          "mistake": 0,
+          "blunder": 1,
+          "acpl": 22,
+          "accuracy": 94.3
+        }
+      }
     }
   }
 ]
