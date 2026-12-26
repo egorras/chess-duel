@@ -107798,5 +107798,1167 @@
         }
       }
     }
+  },
+  {
+    "id": "9QnE7KaP",
+    "rated": false,
+    "variant": "standard",
+    "speed": "blitz",
+    "perf": "blitz",
+    "createdAt": 1798310175504,
+    "lastMoveAt": 1798310716478,
+    "status": "mate",
+    "source": "friend",
+    "players": {
+      "white": {
+        "user": {
+          "name": "daoseeking",
+          "id": "daoseeking"
+        },
+        "rating": 1896
+      },
+      "black": {
+        "user": {
+          "name": "rushego",
+          "id": "rushego"
+        },
+        "rating": 1695
+      }
+    },
+    "fullId": "9QnE7KaPRxBc",
+    "winner": "white",
+    "opening": {
+      "eco": "B12",
+      "name": "Caro-Kann Defense: Advance Variation",
+      "ply": 5
+    },
+    "moves": "e4 c6 d4 d5 e5 Bf5 f4 e6 Bd3 Bg6 Nf3 a6 c3 Nd7 Qc2 f6 f5 exf5 Bxf5 Bxf5 Qxf5 Ne7 Qe6 Nb6 exf6 Qd7 Qxd7+ Nxd7 fxe7 Bxe7 O-O O-O Nbd2 Nb6 Nb3 Nc4 Nbd2 Nd6 b3 a5 Ba3 a4 bxa4 Rxa4 Bxd6 Bxd6 Rae1 Rxa2 Nb3 Rc2 Rc1 Rb2 Nc5 b6 Nd7 Re8 Nde5 c5 Rfe1 cxd4 cxd4 Rb4 h3 Rb2 Rc6 Bxe5 Nxe5 Rd2 Rxb6 Rxd4 Nf3 Rxe1+ Nxe1 Re4 Nf3 d4 Rd6 h5 Nxd4 Re1+ Kh2 Rd1 Kg3 Kf7 Kf4 Ke7 Rd5 Kf6 Rf5+ Ke7 Nc6+ Kd6 Ne5 Rd4+ Kf3 Ke6 Nc6 Rd3+ Kf4 g6 Rg5 Kf6 h4 Rc3 Nd4 Rc4 Ke3 Rc3+ Ke4 Ra3 g4 hxg4 Rxg4 Ra4 Ke3 Ra3+ Ke4 Rh3 Nf3 Rh1 Rf4+ Kg7 Rg4 Rh3 Kf4 Kf6 Ng5 Rh1 Ne4+ Kg7 Kg5 Rd1 Rf4 Rd5+ Kg4 Ra5 Nd6 Ra7 Kg5 Rd7 Ne8+ Kg8 Nf6+ Kg7 Nxd7 Kh7 Rf6 Kh8 Rxg6 Kh7 h5 Kh8 Kf5 Kh7 Nf6+ Kh8 Rh6+ Kg7 Rg6+ Kh8 Rg8#",
+    "clocks": [
+      30003,
+      30003,
+      29915,
+      29915,
+      29795,
+      29771,
+      29731,
+      29651,
+      29731,
+      29187,
+      29587,
+      28179,
+      29507,
+      28035,
+      29435,
+      27219,
+      29299,
+      26739,
+      29163,
+      26387,
+      28939,
+      26275,
+      28155,
+      25115,
+      27795,
+      24443,
+      27211,
+      24443,
+      27139,
+      24323,
+      27035,
+      24115,
+      26507,
+      23971,
+      26363,
+      23835,
+      25579,
+      23579,
+      25323,
+      23443,
+      25235,
+      22819,
+      24915,
+      22659,
+      24771,
+      22579,
+      24643,
+      22371,
+      24403,
+      21939,
+      23947,
+      21747,
+      23331,
+      21147,
+      22899,
+      20723,
+      21571,
+      20275,
+      20811,
+      19795,
+      20563,
+      19323,
+      20131,
+      17907,
+      19819,
+      17779,
+      19571,
+      17427,
+      19003,
+      17291,
+      18835,
+      17035,
+      18715,
+      16923,
+      18475,
+      16723,
+      18411,
+      15787,
+      17811,
+      15675,
+      17643,
+      15587,
+      17467,
+      15251,
+      17075,
+      15131,
+      16755,
+      14627,
+      16195,
+      14451,
+      15987,
+      14171,
+      15795,
+      13995,
+      15531,
+      13531,
+      14187,
+      12979,
+      13875,
+      12355,
+      13299,
+      11787,
+      12123,
+      11659,
+      11739,
+      11531,
+      11659,
+      11307,
+      11563,
+      10979,
+      10699,
+      10571,
+      10603,
+      10259,
+      10259,
+      9627,
+      10019,
+      9499,
+      9627,
+      9035,
+      9091,
+      8883,
+      8683,
+      8387,
+      8531,
+      7571,
+      7859,
+      7347,
+      7387,
+      7131,
+      7291,
+      6707,
+      7051,
+      6555,
+      6891,
+      5835,
+      6227,
+      5283,
+      5963,
+      4955,
+      5675,
+      4691,
+      5571,
+      4507,
+      5499,
+      4435,
+      4963,
+      4291,
+      4731,
+      4203,
+      4267,
+      4203,
+      3843,
+      4203,
+      3731,
+      4131,
+      3667,
+      4043,
+      3547,
+      3940,
+      3250
+    ],
+    "clock": {
+      "initial": 300,
+      "increment": 0,
+      "totalTime": 300
+    },
+    "division": {
+      "middle": 18,
+      "end": 66
+    }
+  },
+  {
+    "id": "lHVdSdbt",
+    "rated": false,
+    "variant": "standard",
+    "speed": "blitz",
+    "perf": "blitz",
+    "createdAt": 1798310718414,
+    "lastMoveAt": 1798311273738,
+    "status": "stalemate",
+    "source": "friend",
+    "players": {
+      "white": {
+        "user": {
+          "name": "rushego",
+          "id": "rushego"
+        },
+        "rating": 1695,
+        "analysis": {
+          "inaccuracy": 10,
+          "mistake": 4,
+          "blunder": 11,
+          "acpl": 122,
+          "accuracy": 64,
+          "phases": {
+            "opening": 97,
+            "middlegame": 57,
+            "endgame": 63
+          }
+        }
+      },
+      "black": {
+        "user": {
+          "name": "daoseeking",
+          "id": "daoseeking"
+        },
+        "rating": 1896,
+        "analysis": {
+          "inaccuracy": 12,
+          "mistake": 6,
+          "blunder": 9,
+          "acpl": 122,
+          "accuracy": 53,
+          "phases": {
+            "opening": 97,
+            "middlegame": 61,
+            "endgame": 40
+          }
+        }
+      }
+    },
+    "fullId": "lHVdSdbtDhwB",
+    "opening": {
+      "eco": "B13",
+      "name": "Caro-Kann Defense: Exchange Variation",
+      "ply": 8
+    },
+    "moves": "e4 c6 Nf3 d5 exd5 cxd5 d4 Nc6 Bd3 Bg4 c3 e6 Bf4 Nf6 h3 Bxf3 Qxf3 Qb6 b3 Be7 O-O Rc8 Qg3 g6 Re1 Nh5 Qg4 Nf6 Qg3 Nh5 Qf3 Kd7 g4 Nxf4 Qxf4 Rhe8 Qh6 Rh8 Nd2 Qc7 Nf3 Rcf8 b4 Nd8 Bb5+ Kc8 Rac1 Kb8 a4 a6 Bd3 g5 Ne5 f6 Nf3 Qf4 Kg2 Bd6 c4 Bxb4 Red1 Bd6 cxd5 exd5 Bf5 Nc6 Rb1 Rf7 h4 gxh4 Qxh4 h5 Rdc1 hxg4 Qxh8+ Ka7 Rxb7+ Kxb7 Qc8+ Kb6 Qxc6+ Ka7 Be6 Qxf3+ Kf1 Qh1+ Ke2 Qf3+ Kd2 Bf4+ Kc2 Qxf2+ Kb1 Bxc1 Bxf7 Qf5+ Kxc1 Qf1+ Kc2 Qc4+ Qxc4 dxc4 Bxc4 Kb6 Be6 a5 Bxg4 Kc6 Bf5 Kd5 Kd3 Kd6 Bc8 Kd5 Ba6 Kd6 Bb5 Kd5 Ke3 Kd6 Ke4 Ke6 d5+ Kd6 Kf5 Kxd5 Kxf6 Kc5 Ke7 Kb6 Kd8 Ka7 Kc7 Ka8 Kb6 Kb8 Kxa5 Ka7 Kb4 Kb6 Kc4 Ka5 Kc5",
+    "clocks": [
+      30003,
+      30003,
+      29875,
+      30003,
+      29795,
+      29995,
+      29715,
+      29931,
+      29595,
+      29851,
+      29427,
+      29779,
+      29203,
+      29779,
+      29067,
+      29659,
+      29067,
+      29499,
+      28659,
+      29331,
+      28467,
+      29227,
+      28123,
+      28651,
+      27083,
+      28483,
+      26243,
+      26867,
+      25755,
+      26411,
+      25427,
+      25995,
+      24195,
+      25675,
+      24195,
+      25299,
+      23795,
+      23779,
+      22235,
+      23507,
+      21851,
+      22851,
+      21067,
+      22643,
+      20707,
+      22411,
+      20107,
+      21379,
+      19851,
+      20515,
+      19163,
+      20411,
+      18939,
+      19923,
+      17771,
+      19643,
+      17115,
+      19147,
+      15795,
+      18579,
+      15179,
+      17827,
+      14755,
+      17723,
+      14051,
+      17139,
+      12123,
+      16019,
+      11403,
+      15355,
+      11203,
+      14875,
+      10123,
+      13835,
+      9627,
+      13739,
+      7483,
+      13467,
+      7443,
+      13115,
+      5595,
+      12323,
+      2835,
+      11979,
+      2755,
+      10659,
+      2659,
+      10563,
+      2531,
+      10315,
+      2411,
+      8379,
+      2131,
+      7643,
+      1899,
+      7339,
+      1755,
+      7067,
+      1675,
+      6883,
+      1491,
+      6883,
+      1419,
+      6755,
+      1283,
+      6667,
+      1283,
+      6515,
+      1283,
+      6427,
+      1275,
+      6315,
+      1147,
+      6315,
+      1067,
+      6211,
+      1067,
+      6147,
+      975,
+      6083,
+      974,
+      6003,
+      869,
+      5899,
+      787,
+      5827,
+      787,
+      5755,
+      787,
+      5691,
+      787,
+      5603,
+      756,
+      5483,
+      756,
+      5347,
+      756,
+      5283,
+      756,
+      5187,
+      672,
+      5128,
+      620
+    ],
+    "analysis": [
+      {
+        "eval": 18
+      },
+      {
+        "eval": 31
+      },
+      {
+        "eval": 17
+      },
+      {
+        "eval": 21
+      },
+      {
+        "eval": 14
+      },
+      {
+        "eval": 7
+      },
+      {
+        "eval": 0
+      },
+      {
+        "eval": 13
+      },
+      {
+        "eval": 0
+      },
+      {
+        "eval": 0
+      },
+      {
+        "eval": 0
+      },
+      {
+        "eval": 0
+      },
+      {
+        "eval": 0
+      },
+      {
+        "eval": 21
+      },
+      {
+        "eval": 7
+      },
+      {
+        "eval": 12
+      },
+      {
+        "eval": 6
+      },
+      {
+        "eval": 24
+      },
+      {
+        "eval": 9
+      },
+      {
+        "eval": 28
+      },
+      {
+        "eval": 29
+      },
+      {
+        "eval": 29
+      },
+      {
+        "eval": -41,
+        "best": "b1d2",
+        "variation": "Nd2 O-O Qe3 Rfe8 Nf3 Nh5 Bh2 Bd8 c4 Bc7 c5 Bxh2+",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Nd2 was best."
+        }
+      },
+      {
+        "eval": 40,
+        "best": "f6h5",
+        "variation": "Nh5 Qe3 Nxf4 Qxf4 Qa5 Rc1 O-O Nd2 Ba3 Rc2 Bb2 b4",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Nh5 was best."
+        }
+      },
+      {
+        "eval": -44,
+        "best": "g3e3",
+        "variation": "Qe3 O-O Nd2 Nh5 Bh2 Qd8 g4 Nf6 Kh1 Bd6 f4 Qa5",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Qe3 was best."
+        }
+      },
+      {
+        "eval": -52
+      },
+      {
+        "eval": -52
+      },
+      {
+        "eval": 38,
+        "best": "h5f4",
+        "variation": "Nxf4 Qxf4 Qd8 Qe3 Bg5 f4 Bh6 Nd2 Qa5 b4 Qa3 Rac1",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Nxf4 was best."
+        }
+      },
+      {
+        "eval": -39,
+        "best": "g4f3",
+        "variation": "Qf3 O-O Nd2 Rfe8 Rad1 Qd8 g4 Nd7 Kg2 a6 Qe3 Bf6",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Qf3 was best."
+        }
+      },
+      {
+        "eval": -44
+      },
+      {
+        "eval": -50
+      },
+      {
+        "eval": 280,
+        "best": "h5f4",
+        "variation": "Nxf4 Qxf4 Qd8 Qe3 Bg5 Qe2 O-O Nd2 Nb8 Rac1 Qa5 b4",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Nxf4 was best."
+        }
+      },
+      {
+        "eval": -98,
+        "best": "f4h6",
+        "variation": "Bh6 f5 Qe2 Qd8 Nd2 Bf8 Qxe6+ Kc7 Qe3 Kb8 Rac1 Bxh6",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Bh6 was best."
+        }
+      },
+      {
+        "eval": -73
+      },
+      {
+        "eval": -91
+      },
+      {
+        "eval": 114,
+        "best": "b6c7",
+        "variation": "Qc7 Qxc7+ Rxc7 Nd2 Bd6 Kg2 Ke7 Rad1 Rd8 h4 Rdc8 g5",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Qc7 was best."
+        }
+      },
+      {
+        "eval": -58,
+        "best": "f4f7",
+        "variation": "Qxf7 Nd8 Qxh7 Rf8 Re3 Nf7 h4 Qd6 Nd2 Qf4 Nf3 Kd8",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Qxf7 was best."
+        }
+      },
+      {
+        "eval": -36
+      },
+      {
+        "eval": -44
+      },
+      {
+        "eval": 22,
+        "best": "e7d6",
+        "variation": "Bd6 Nf3 Kc7 Qe3 Kb8 c4 Qc7 cxd5 exd5 Ne5 Bxe5 dxe5",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Bd6 was best."
+        }
+      },
+      {
+        "eval": 20
+      },
+      {
+        "eval": 96,
+        "best": "e7f8",
+        "variation": "Bf8 Qc1 h5 g5 Bg7 Qe3 Ke7 Nh4 Qd6 Rad1 Rhd8 b4",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Bf8 was best."
+        }
+      },
+      {
+        "eval": -34,
+        "best": "d3b5",
+        "variation": "Bb5 Kc8 c4 Bd6 Bxc6 bxc6 Ne5 Kb7 c5 Bxe5 Rxe5 Rfg8",
+        "judgment": {
+          "name": "Mistake",
+          "comment": "Mistake. Bb5 was best."
+        }
+      },
+      {
+        "eval": 247,
+        "best": "e7d6",
+        "variation": "Bd6 b5 Na5 Ne5+ Bxe5 dxe5 Qxc3 Bf1 Qd4 Rad1 Qb4 Rb1",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Bd6 was best."
+        }
+      },
+      {
+        "eval": 141,
+        "best": "f3e5",
+        "variation": "Ne5+ Kc8 c4 Kb8 cxd5 exd5 Rac1 Qd6 Qf4 Nc6 Nxc6+ bxc6",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Ne5+ was best."
+        }
+      },
+      {
+        "eval": 115
+      },
+      {
+        "eval": 50,
+        "best": "c3c4",
+        "variation": "c4 Bd6 Ne5 Bxe5 dxe5 Kb8 Qe3 Qb6 Qxb6 axb6 Rad1 dxc4",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. c4 was best."
+        }
+      },
+      {
+        "eval": 101
+      },
+      {
+        "eval": -46,
+        "best": "c3c4",
+        "variation": "c4 Bxb4 cxd5 Qd6 Ne5 a6 Nc4 Qxd5 Qf4+ e5 Rxe5 Bd6",
+        "judgment": {
+          "name": "Mistake",
+          "comment": "Mistake. c4 was best."
+        }
+      },
+      {
+        "eval": -14
+      },
+      {
+        "eval": -48
+      },
+      {
+        "eval": 38,
+        "best": "e7d6",
+        "variation": "Bd6 Rc2 f5 gxf5 gxf5 Kf1 Bf4 Qh4 Rhg8 c4 dxc4 b5",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Bd6 was best."
+        }
+      },
+      {
+        "eval": -186,
+        "best": "b4b5",
+        "variation": "b5 axb5 axb5 f6 b6 Qxb6 c4 Bb4 Re3 Qc7 Bf1 Rf7",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. b5 was best."
+        }
+      },
+      {
+        "eval": -198
+      },
+      {
+        "eval": -198
+      },
+      {
+        "eval": -193
+      },
+      {
+        "eval": -262,
+        "best": "e1e3",
+        "variation": "Re3 Nf7 Qh5 e5 Bf5 e4 Nh2 Nd6 Nf1 Nxf5 gxf5 Qxf5",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Re3 was best."
+        }
+      },
+      {
+        "eval": -161,
+        "best": "d8f7",
+        "variation": "Nf7 Qh5 e5 Bf5 e4 Nh2 Nd6 b5 a5 b6 Nxf5 gxf5",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Nf7 was best."
+        }
+      },
+      {
+        "eval": -368,
+        "best": "e1e3",
+        "variation": "Re3 Nf7 Qh5 e5 Rce1 Bc7 b5 a5 Bf5 e4 Bxe4 dxe4",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Re3 was best."
+        }
+      },
+      {
+        "eval": -149,
+        "best": "d8f7",
+        "variation": "Nf7 Qh5 Ne5 Be2 Ng6 c5 Qe4 Qh6 Nf4+ Kg1 Nxe2+ Rxe2",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Nf7 was best."
+        }
+      },
+      {
+        "eval": -467,
+        "best": "e1e3",
+        "variation": "Re3 Nf7 Qh5 e5 cxd5 exd4 Rc4 Bc5 Re2 Ne5 Nxe5 fxe5",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Re3 was best."
+        }
+      },
+      {
+        "eval": -285,
+        "best": "d8f7",
+        "variation": "Nf7 Qh5 e5 Bf5 e4 Ng1 dxc4 Rxc4 a5 Rc2 Nd6 Be6",
+        "judgment": {
+          "name": "Mistake",
+          "comment": "Mistake. Nf7 was best."
+        }
+      },
+      {
+        "eval": -298
+      },
+      {
+        "eval": -148,
+        "best": "d8f7",
+        "variation": "Nf7 Qh5 e5 Re1 exd4 Rb1 Ne5 Nxe5 fxe5 Bf5 e4 Rxe4",
+        "judgment": {
+          "name": "Mistake",
+          "comment": "Mistake. Nf7 was best."
+        }
+      },
+      {
+        "eval": -142
+      },
+      {
+        "eval": 0,
+        "best": "b8a7",
+        "variation": "Ka7 Rh1 Nf7 Qg7 h5 Rb1 a5 Be6 hxg4 hxg4 Rxh1 Rxh1",
+        "judgment": {
+          "name": "Mistake",
+          "comment": "Mistake. Ka7 was best."
+        }
+      },
+      {
+        "eval": -240,
+        "best": "c1c6",
+        "variation": "Rxc6 bxc6 Rb1+ Ka8 Qg7 Rb8 Bd7 Rhc8 Rxb8+ Kxb8 Bxc8 Kxc8",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Rxc6 was best."
+        }
+      },
+      {
+        "eval": -237
+      },
+      {
+        "eval": -173
+      },
+      {
+        "eval": -60,
+        "best": "h8e8",
+        "variation": "Re8 hxg5 Re2 Qh2 Qxh2+ Nxh2 Bxh2 gxf6 Rxf6 Kxh2 h5 Kg1",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Re8 was best."
+        }
+      },
+      {
+        "eval": -357,
+        "best": "h6f4",
+        "variation": "Qxf4 Bxf4 Be6 Rg7 Bxd5 Nd8 Kh3 h5 Rg1 Rd7 Ba2 Bd6",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Qxf4 was best."
+        }
+      },
+      {
+        "eval": -350
+      },
+      {
+        "eval": -599,
+        "best": "d1h1",
+        "variation": "Rh1 Rff8 Qg3 hxg4 Qxf4 Bxf4 Rxh8 gxf3+ Kxf3 Rxh8 Kxf4 Nxd4",
+        "judgment": {
+          "name": "Mistake",
+          "comment": "Mistake. Rh1 was best."
+        }
+      },
+      {
+        "eval": -560
+      },
+      {
+        "eval": -535
+      },
+      {
+        "eval": -512
+      },
+      {
+        "eval": -918,
+        "best": "f3g1",
+        "variation": "Ng1 Qxf5 Qe8 Rc7 Qe2 Rh7 Qc2 Rh2+ Kf1 Qd7 Qd3 f5",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. Ng1 was best."
+        }
+      },
+      {
+        "eval": 0,
+        "best": "f7b7",
+        "variation": "Rxb7 Nd2 g3 Rf1 Qxf5 Qh3 Qf4 Qxg3 Qxd2 Qxd6 Rg7+ Kh1",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Rxb7 was best."
+        }
+      },
+      {
+        "eval": 0
+      },
+      {
+        "mate": 5,
+        "best": "b7a7",
+        "variation": "Ka7 Rxc6 Qxf3+ Kg1 Bh2+ Kxh2 Qxf2+ Kh1 Qf1+ Kh2 g3+ Kxg3",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Checkmate is now unavoidable. Ka7 was best."
+        }
+      },
+      {
+        "eval": 0,
+        "best": "c1c6",
+        "variation": "Rxc6+ Ka5 Rxa6+ Kb4 Rb6+ Ka3 Qc3+ Kxa4 Bc2#",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Lost forced checkmate sequence. Rxc6+ was best."
+        }
+      },
+      {
+        "eval": 20
+      },
+      {
+        "mate": -8,
+        "best": "f3e5",
+        "variation": "Ne5 Qxf5 Qxd6 Qe4+ Kg3 fxe5 Rc7+ Rxc7 Qxc7+ Ka8 dxe5 d4",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Checkmate is now unavoidable. Ne5 was best."
+        }
+      },
+      {
+        "eval": -1322,
+        "best": "g4f3",
+        "variation": "gxf3+ Kf1 Rg7 Qa8+ Kxa8 Bxd5+ Ka7 Bxf3 Qxf3 Re1 Rh7 Re7+",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Lost forced checkmate sequence. gxf3+ was best."
+        }
+      },
+      {
+        "mate": -10,
+        "best": "g2g1",
+        "variation": "Kg1 g3 Qc2 Rg7 Kf1 gxf2 Qxf2 Qh1+ Ke2 Qxc1 Bxd5 Qc2+",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Checkmate is now unavoidable. Kg1 was best."
+        }
+      },
+      {
+        "eval": -1176,
+        "best": "f7h7",
+        "variation": "Rh7 Qd7+ Rxd7 Bxd7 g3 Rc2 Qd1+ Kg2 Qxc2 Kh3 gxf2 Kg2",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Lost forced checkmate sequence. Rh7 was best."
+        }
+      },
+      {
+        "eval": -1180
+      },
+      {
+        "eval": -1078
+      },
+      {
+        "eval": -1040
+      },
+      {
+        "eval": -756
+      },
+      {
+        "eval": -1076
+      },
+      {
+        "eval": -1012
+      },
+      {
+        "eval": -1047
+      },
+      {
+        "eval": 0,
+        "best": "f7b7",
+        "variation": "Rb7+ Qxb7+ Kxb7 Bxd5+ Ka7 Rd1 Qe3 Bc4 Qc3 Bd5 Kb8 Bf7",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Rb7+ was best."
+        }
+      },
+      {
+        "mate": -1,
+        "best": "c6c5",
+        "variation": "Qc5+ Ka8 Qc8+ Ka7",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Checkmate is now unavoidable. Qc5+ was best."
+        }
+      },
+      {
+        "eval": 453,
+        "best": "f2b2",
+        "variation": "Qb2#",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Lost forced checkmate sequence. Qb2# was best."
+        }
+      },
+      {
+        "eval": 98
+      },
+      {
+        "eval": 389,
+        "best": "f5f4",
+        "variation": "Qf4+ Kb1 Qxd4 Bxd5 Qb6+ Kc2 Qxc6+ Bxc6 f5 Bd7 g3 Bc6",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Blunder. Qf4+ was best."
+        }
+      },
+      {
+        "eval": 418
+      },
+      {
+        "eval": 738,
+        "best": "f1e2",
+        "variation": "Qe2+ Kb3 Qd1+ Qc2 Qxd4 Qc7+ Ka8 Qc6+ Ka7 Bxd5 Qe3+ Kb4",
+        "judgment": {
+          "name": "Mistake",
+          "comment": "Mistake. Qe2+ was best."
+        }
+      },
+      {
+        "eval": 690
+      },
+      {
+        "eval": 638
+      },
+      {
+        "eval": 620
+      },
+      {
+        "eval": 729
+      },
+      {
+        "eval": 662
+      },
+      {
+        "eval": 9165,
+        "best": "f6f5",
+        "variation": "f5 Kc3 g3 Bd5 Ka5 Kb3 Kb6 Kb4 Kc7 Kc4 Kd6 Bh1",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Inaccuracy. f5 was best."
+        }
+      },
+      {
+        "eval": 1429
+      },
+      {
+        "eval": 1416
+      },
+      {
+        "eval": 9042
+      },
+      {
+        "eval": 9064
+      },
+      {
+        "eval": 8999
+      },
+      {
+        "mate": 14,
+        "best": "d5c6",
+        "variation": "Kc6 Kc4 Kd6 Bg6 Kd7 Kc5 Ke6 Bd3 f5 d5+ Kf7 Bxf5",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Checkmate is now unavoidable. Kc6 was best."
+        }
+      },
+      {
+        "eval": 1438,
+        "best": "d3c4",
+        "variation": "Kc4 Kc6 d5+ Kd6 Kd4 Ke7 Kc5 Kf8 d6 Kg7 d7 Kh6",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Lost forced checkmate sequence. Kc4 was best."
+        }
+      },
+      {
+        "eval": 9165
+      },
+      {
+        "eval": 1534
+      },
+      {
+        "eval": 1049
+      },
+      {
+        "eval": 923
+      },
+      {
+        "eval": 918
+      },
+      {
+        "eval": 8949
+      },
+      {
+        "eval": 8483
+      },
+      {
+        "eval": 9033
+      },
+      {
+        "eval": 1262
+      },
+      {
+        "eval": 922
+      },
+      {
+        "eval": 997
+      },
+      {
+        "eval": 761
+      },
+      {
+        "eval": 760
+      },
+      {
+        "eval": 769
+      },
+      {
+        "eval": 768
+      },
+      {
+        "eval": 774
+      },
+      {
+        "mate": 18,
+        "best": "c5d5",
+        "variation": "Kd5 Kd7 Kc5 Kc7 Kd5 Kb6 Kd6 Kxa5 Kc5 Be8 Kd6 Kb6",
+        "judgment": {
+          "name": "Mistake",
+          "comment": "Checkmate is now unavoidable. Kd5 was best."
+        }
+      },
+      {
+        "eval": 751,
+        "best": "e7d6",
+        "variation": "Kd6 Kb7 Bd7 Kb8 Kc6 Ka7 Kc7 Ka8 Bc6+ Ka7 Bb5 Ka8",
+        "judgment": {
+          "name": "Mistake",
+          "comment": "Lost forced checkmate sequence. Kd6 was best."
+        }
+      },
+      {
+        "mate": 13,
+        "best": "b6c5",
+        "variation": "Kc5 Kc7 Kd5 Kb6 Kd6 Kxa5 Kc5 Be8 Kc4 Kb6 Kd4 a5",
+        "judgment": {
+          "name": "Mistake",
+          "comment": "Checkmate is now unavoidable. Kc5 was best."
+        }
+      },
+      {
+        "mate": 12
+      },
+      {
+        "mate": 12
+      },
+      {
+        "mate": 11
+      },
+      {
+        "mate": 11
+      },
+      {
+        "eval": 5331,
+        "best": "b5a6",
+        "variation": "Ba6 Ka8 Kxa5 Ka7 Kb5 Kb8 Kb6 Ka8 Kc7 Ka7 Bb5 Ka8",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Lost forced checkmate sequence. Ba6 was best."
+        }
+      },
+      {
+        "mate": 9,
+        "best": "b8c7",
+        "variation": "Kc7 Bc4 Kb7 Be2 Kc6 Kb4 Kd6 Kb5 Ke5 a5 Kd5 Bc4+",
+        "judgment": {
+          "name": "Inaccuracy",
+          "comment": "Checkmate is now unavoidable. Kc7 was best."
+        }
+      },
+      {
+        "mate": 12
+      },
+      {
+        "mate": 12
+      },
+      {
+        "mate": 14
+      },
+      {
+        "mate": 14
+      },
+      {
+        "eval": 0,
+        "best": "c4c3",
+        "variation": "Kc3 Kb6 Kb4 Kc7 Kc5 Kb7 a5 Kc7 a6 Kd8 Kd6 Kc8",
+        "judgment": {
+          "name": "Blunder",
+          "comment": "Lost forced checkmate sequence. Kc3 was best."
+        }
+      }
+    ],
+    "clock": {
+      "initial": 300,
+      "increment": 0,
+      "totalTime": 300
+    },
+    "division": {
+      "middle": 20,
+      "end": 84
+    }
   }
 ]
