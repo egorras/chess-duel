@@ -26,7 +26,12 @@ async function loadManifest() {
         if (!response.ok) throw new Error('manifest not found');
         const data = await response.json();
         if (Array.isArray(data.months) && data.months.length > 0) {
-            return data.months.slice().sort();
+            // The current month has no data file until its first game is
+            // fetched; include it anyway so a new month/year is selectable
+            // from day one.
+            const now = new Date();
+            const currentKey = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}`;
+            return [...new Set([...data.months, currentKey])].sort();
         }
         throw new Error('manifest empty');
     } catch (error) {

@@ -20,12 +20,20 @@ function displayStats(stats) {
         // Get player names from global data if available
         const playerNames = getPlayerNames(globalGamesByMonth) || ['Player 1', 'Player 2'];
         
+        const emptyPlayerStats = {
+            wins: 0, losses: 0, draws: 0, bestStreak: 0, avgAccuracy: 0,
+            blunders: 0, mistakes: 0, inaccuracies: 0,
+            winsAsWhite: 0, winsAsBlack: 0, gamesAsWhite: 0, gamesAsBlack: 0,
+            kingWalks: [], avgTimeRemaining: [], fastestWin: Infinity
+        };
         const emptyStats = {
             player1Name: playerNames[0],
             player2Name: playerNames[1],
             totalGames: 0,
-            player1: { wins: 0, losses: 0, draws: 0, bestStreak: 0, avgAccuracy: 0, blunders: 0, mistakes: 0 },
-            player2: { wins: 0, losses: 0, draws: 0, bestStreak: 0, avgAccuracy: 0, blunders: 0, mistakes: 0 },
+            player1: emptyPlayerStats,
+            player2: emptyPlayerStats,
+            gameLengths: [],
+            byTermination: {},
             drawStreak: { current: 0, best: 0 },
             avgGameLength: '-',
             longestGame: '-',

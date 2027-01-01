@@ -179,6 +179,11 @@ let currentMonthlyMetric = 'winrate';
 function renderMonthlyWinrateChart(stats, player1Name, player2Name, metric = 'winrate') {
     const canvas = document.getElementById('monthly-winrate-chart');
     if (!canvas || !stats || !stats.monthlyStats) {
+        // No games in this range: don't leave the previous range's chart up
+        if (window.monthlyWinrateChart) {
+            window.monthlyWinrateChart.destroy();
+            window.monthlyWinrateChart = null;
+        }
         console.warn('Monthly chart render skipped - missing requirements:', {
             canvas: !!canvas,
             stats: !!stats,

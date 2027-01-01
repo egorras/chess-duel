@@ -1,7 +1,7 @@
 // Global state
 let globalGamesByMonth = {};
 let globalPlayerNames = [];
-let manifestMonths = []; // full list of month keys that have data, independent of what's been fetched
+let manifestMonths = []; // month keys that have data, plus the current month; independent of what's been fetched
 window.globalGamesByMonth = globalGamesByMonth; // Expose for calendar
 
 // Month keys that must be loaded to render a given route (year/month), against
@@ -29,8 +29,9 @@ function displayStatsWithChart(gamesByMonth) {
     const stats = calculateStats(gamesByMonth, globalGamesByMonth, getPlayerNames);
     displayStats(stats);
 
-    // Render the points chart, opening stats, and skirmishes
-    if (stats && Object.keys(gamesByMonth).length > 0) {
+    // Render the points chart, opening stats, and skirmishes. Runs for empty
+    // ranges too, so the previous range's data doesn't stay on screen.
+    if (Object.keys(globalGamesByMonth).length > 0) {
         const [player1Name, player2Name] = getPlayerNames(globalGamesByMonth);
         
         // Only render charts if their tabs are active (prevents blinking)
@@ -684,6 +685,13 @@ async function init() {
         globalGamesByMonth = {};
         window.globalGamesByMonth = globalGamesByMonth; // Expose for calendar
         await ensureMonthsLoaded(globalGamesByMonth, initialKeys);
+
+        // Nothing in range yet (e.g. start of a new year): load the latest
+        // month with games, since player names, "last updated" and the recent
+        // games loader all rely on at least one loaded game.
+        for (let i = manifestMonths.length - 1; i >= 0 && Object.keys(globalGamesByMonth).length === 0; i--) {
+            await ensureMonthsLoaded(globalGamesByMonth, [manifestMonths[i]]);
+        }
         globalPlayerNames = getPlayerNames(globalGamesByMonth);
 
         setupDateRangeSelectors();
